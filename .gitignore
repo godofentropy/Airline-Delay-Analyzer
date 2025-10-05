@@ -1,1 +1,62 @@
 # Airline Delay Analyzer Ignore Rules
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# =========================
+# Virtual Environments
+# =========================
+delay/
+venv/
+env/
+.venv/
+ENV/
+*.env
+.env.*
+
+# =========================
+# Data and Outputs
+# =========================
+data/
+*.csv
+*.dat
+*.db
+*.sqlite3
+
+# =========================
+# Visuals and Figures
+# =========================
+visuals/
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# =========================
+# IDE and OS
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Build Artifacts
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+*.spec
+
+# =========================
+# Streamlit and Cache
+# =========================
+.streamlit/
+.cache/
+__pycache__/
