@@ -27,7 +27,7 @@ data/
 *.dat
 *.db
 *.sqlite3
-
+flights.csv
 # =========================
 # Visuals and Figures
 # =========================
